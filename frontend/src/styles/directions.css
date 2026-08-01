@@ -1,0 +1,59 @@
+/* ===========================================================================
+   DESIGN DIRECTIONS
+   ---------------------------------------------------------------------------
+   The kinetic-industrial direction is used here for Slice House Pizza, with
+   warm, appetizing accent tones. The orange accent maps naturally to fire,
+   ovens, and the bold energy a pizza brand wants.
+   =========================================================================== */
+
+:root {
+  --step: 0.5rem;
+  --measure: 68ch;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 180ms;
+  --dur-mid: 420ms;
+  --dur-slow: 900ms;
+}
+
+/* ---------------------------------------------------------------------------
+   KINETIC-INDUSTRIAL (Slice House adaptation)
+   Bold dark base, fiery orange accent, monospace utility type for that
+   industrial edge. The orange reads as heat and flame — appropriate for
+   a wood-fired pizza operation.
+--------------------------------------------------------------------------- */
+[data-direction='kinetic-industrial'] {
+  --bg:            #0e1013;
+  --bg-raised:     #171a1f;
+  --surface:       #1e232a;
+  --ink:           #e8eaed;
+  --ink-muted:     #939aa4;
+  --rule:          #2c333c;
+  --accent:        #ff5c1a;
+  --accent-ink:    #0e1013;
+  --signal:        #7dd3c0;
+
+  --font-display: 'Archivo Expanded', 'Archivo', 'Helvetica Neue', sans-serif;
+  --font-body:    'Inter', system-ui, sans-serif;
+  --font-utility: 'JetBrains Mono', ui-monospace, monospace;
+
+  --display-weight: 700;
+  --display-tracking: -0.03em;
+  --display-case: none;
+  --utility-tracking: 0.14em;
+  --utility-case: uppercase;
+
+  --scale-ratio: 1.333;
+  --section-y: clamp(5rem, 11vw, 9rem);
+  --radius: var(--radius-sm);
+  --border-weight: 1px;
+}
+
+/* ---------------------------------------------------------------------------
+   Client palette locks.
+--------------------------------------------------------------------------- */
+[style*='--brand-1'] { --accent: var(--brand-1); }
+[style*='--brand-2'] { --signal: var(--brand-2); }
